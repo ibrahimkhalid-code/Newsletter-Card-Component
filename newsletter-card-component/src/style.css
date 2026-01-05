@@ -1,0 +1,125 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* write your CSS here */
+:root {
+  --heading-color: #272d3b;
+  --bg-color: #e6e9fb;
+  --border-color: #e8ebfb;
+  --btn-bg: #111827;
+  --color-desc: #64748b;
+  --bg-card: #fff;
+}
+.center-flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  background-color: var(--bg-color);
+  height: 100vh;
+  padding: 80px 40px;
+}
+.card {
+  background-color: var(--bg-card);
+  border-radius: 16px;
+  padding: 50px;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px;
+  justify-content: space-around;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+h1 {
+  font-size: 28px;
+}
+.card-desc {
+  font-size: 15px;
+  text-align: center;
+  line-height: 1.6;
+  color: var(--p-color);
+  margin-bottom: 35px;
+}
+form {
+  margin-bottom: 25px;
+  gap: 5px;
+  flex-direction: column;
+}
+form input {
+  padding: 15px 20px;
+  border: 1px solid var(--p-color);
+  font-size: 20px;
+  outline: none;
+  border-radius: 5px;
+  border: 1px solid var(--border-color);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+form input:focus {
+  border-color: rgba(38, 61, 133, 0.933);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+form button {
+  padding: 18px 25px;
+  color: var(--bg-card);
+  background-color: var(--btn-bg);
+  outline: none;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-left: 20px;
+}
+form button.ckecked {
+  opacity: 0.5;
+}
+.card-check {
+  align-items: flex-start;
+  gap: 5px;
+  font-size: 14px;
+  margin-top: 30px;
+}
+.card-check label {
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.success-message {
+  background: #d1fae5;
+  color: #065f46;
+  padding: 16px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  display: none;
+  margin-bottom: 20px;
+}
+
+.success-message.show {
+  display: block;
+}
+@media (max-width: 600px) {
+  h1 {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  .card-desc {
+    font-size: 15px;
+  }
+  .card {
+    max-width: 400px;
+  }
+  form {
+    flex-direction: column;
+  }
+  form button {
+    width: 100%;
+    margin-top: 20px;
+  }
+}

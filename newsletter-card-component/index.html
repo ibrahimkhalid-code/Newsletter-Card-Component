@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/style.css" />
+    <title>Newsletter Card Component - FrontendPro Challenge</title>
+  </head>
+  <body>
+    <!-- Write your HTML here -->
+    <div class="container center-flex">
+      <div class="card center-flex">
+        <h1>Level Up Your Frontend Skills</h1>
+        <p class="card-desc">
+          Sign up for our free newsletter to receive weekly coding challenges
+          that will help you improve your frontend development skills.
+        </p>
+        <p class="success-message" id="successMessage">
+          🎉 Thank you for subscribing! Check your email for confirmation.
+        </p>
+        <form id="form" action="#" class="center-flex">
+          <div class="input-group center-flex">
+            <input
+              type="email"
+              id="email"
+              placeholder=" Enter your email address"
+              required
+            />
+            <button class="" type="submit" id="submit">Subscribe</button>
+          </div>
+          <div class="card-check center-flex">
+            <input type="checkbox" id="checkbox" required />
+            <label for="checkbox">
+              By checking this box, you agree to receive our weekly newsletter
+              containing coding challenges, tips, and other related content. You
+              may unsubscribe from the newsletter at any time
+            </label>
+          </div>
+        </form>
+      </div>
+    </div>
+    <script src="src/script.js"></script>
+  </body>
+</html>
